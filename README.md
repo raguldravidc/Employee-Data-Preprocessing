@@ -50,8 +50,8 @@ The project includes visualizations for:
       │
       ├── employee_data.csv
       ├── employee_data_preprocessed.csv
-      ├── preprocessing.py
-      ├── YuvaIntern_Week1_ML_Data_Preprocessing_Report.docx
+      ├── employee_data_preprocessing.py
+      ├── YuvaIntern_Week1_ML_Data_Preprocessing_Report2.docx
       └── README.md
 
 Result
